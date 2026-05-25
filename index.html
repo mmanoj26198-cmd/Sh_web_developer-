@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>SH Web Developer</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#000;
+      overflow-x:hidden;
+    }
+
+    .glow{
+      box-shadow:0 0 25px rgba(34,211,238,0.5);
+    }
+  </style>
+</head>
+
+<body class="text-white font-sans">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full bg-black/80 backdrop-blur-lg border-b border-cyan-500/20 z-50">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <div class="flex items-center gap-3">
+
+      <img
+      src="logo.png"
+      alt="Logo"
+      class="w-14 h-14 object-contain">
+
+      <h1 class="text-2xl font-black text-cyan-400">
+        SH WEB DEVELOPER
+      </h1>
+
+    </div>
+
+    <div class="hidden md:flex gap-8 text-gray-300 font-semibold">
+
+      <a href="#home" class="hover:text-cyan-400 transition">Home</a>
+
+      <a href="#about" class="hover:text-cyan-400 transition">About</a>
+
+      <a href="#services" class="hover:text-cyan-400 transition">Services</a>
+
+      <a href="#pricing" class="hover:text-cyan-400 transition">Pricing</a>
+
+      <a href="#reviews" class="hover:text-cyan-400 transition">Reviews</a>
+
+      <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+<section
+id="home"
+class="min-h-screen flex items-center justify-center text-center px-6 relative">
+
+  <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/20 via-black to-blue-700/20"></div>
+
+  <div class="relative z-10 max-w-5xl pt-24">
+
+    <div class="inline-block border border-cyan-400 text-cyan-300 px-5 py-2 rounded-full text-sm mb-8">
+      WE CODE YOUR DREAMS
+    </div>
+
+    <h1 class="text-5xl md:text-8xl font-black leading-tight">
+
+      Ultra Pro
+      <span class="text-cyan-400">Website</span>
+      <br>
+      Development Agency
+
+    </h1>
+
+    <p class="mt-8 text-lg md:text-2xl text-gray-300 leading-relaxed">
+
+      Budget Friendly Web Solutions for businesses,
+      startups and creators.
+
+    </p>
+
+    <div class="mt-12 flex flex-col sm:flex-row gap-5 justify-center">
+
+      <a
+      href="tel:9650787601"
+      class="bg-cyan-400 text-black px-10 py-5 rounded-2xl font-bold hover:scale-105 transition glow">
+
+        Call Now
+
+      </a>
+
+      <a
+      href="https://wa.me/919650787601"
+      class="border border-cyan-400 px-10 py-5 rounded-2xl font-bold hover:bg-cyan-400 hover:text-black transition">
+
+        WhatsApp
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section
+id="about"
+class="max-w-7xl mx-auto px-6 py-28">
+
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+
+      <h2 class="text-5xl font-black mb-8">
+
+        About
+        <span class="text-cyan-400">Agency</span>
+
+      </h2>
+
+      <p class="text-gray-300 text-lg leading-relaxed">
+
+        SH Web Developer is a modern web development agency
+        focused on creating premium and budget friendly websites.
+
+      </p>
+
+    </div>
+
+    <div class="bg-gradient-to-br from-cyan-500/20 to-blue-700/20 border border-cyan-400/20 rounded-3xl p-10 flex justify-center">
+
+      <img
+      src="logo.png"
+      class="max-h-80 object-contain">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<section
+id="services"
+class="bg-zinc-950 py-28 px-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <div class="text-center mb-20">
+
+      <h2 class="text-5xl font-black">
+        Our Services
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-black border border-zinc-800 rounded-3xl p-8 hover:border-cyan-400 transition">
+
+        <h3 class="text-2xl font-bold text-cyan-400">
+          Business Website
+        </h3>
+
+        <p class="mt-4 text-gray-400">
+          Professional websites for businesses.
+        </p>
+
+      </div>
+
+      <div class="bg-black border border-zinc-800 rounded-3xl p-8 hover:border-cyan-400 transition">
+
+        <h3 class="text-2xl font-bold text-cyan-400">
+          E-Commerce
+        </h3>
+
+        <p class="mt-4 text-gray-400">
+          Online store with premium design.
+        </p>
+
+      </div>
+
+      <div class="bg-black border border-zinc-800 rounded-3xl p-8 hover:border-cyan-400 transition">
+
+        <h3 class="text-2xl font-bold text-cyan-400">
+          Portfolio Website
+        </h3>
+
+        <p class="mt-4 text-gray-400">
+          Creative personal portfolio websites.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRICING -->
+<section
+id="pricing"
+class="max-w-7xl mx-auto px-6 py-28">
+
+  <div class="text-center mb-20">
+
+    <h2 class="text-5xl font-black">
+      Pricing Plans
+    </h2>
+
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <!-- BASIC -->
+    <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-10">
+
+      <h3 class="text-3xl font-bold text-cyan-400">
+        Basic
+      </h3>
+
+      <p class="text-6xl font-black mt-6">
+        ₹4K
+      </p>
+
+      <ul class="mt-8 space-y-4 text-gray-300">
+
+        <li>✔ Responsive Design</li>
+        <li>✔ 3-5 Pages</li>
+        <li>✔ Contact Form</li>
+
+      </ul>
+
+    </div>
+
+    <!-- STANDARD -->
+    <div class="bg-gradient-to-b from-cyan-500 to-blue-700 rounded-3xl p-10 text-black scale-105 glow">
+
+      <h3 class="text-3xl font-black">
+        Standard
+      </h3>
+
+      <p class="text-6xl font-black mt-6">
+        ₹7K
+      </p>
+
+      <ul class="mt-8 space-y-4 font-semibold">
+
+        <li>✔ Premium Design</li>
+        <li>✔ Animations</li>
+        <li>✔ SEO Friendly</li>
+
+      </ul>
+
+    </div>
+
+    <!-- PREMIUM -->
+    <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-10">
+
+      <h3 class="text-3xl font-bold text-cyan-400">
+        Premium
+      </h3>
+
+      <p class="text-6xl font-black mt-6">
+        ₹10K
+      </p>
+
+      <ul class="mt-8 space-y-4 text-gray-300">
+
+        <li>✔ Ultra Pro Design</li>
+        <li>✔ 10 Pages</li>
+        <li>✔ Full Support</li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REVIEWS -->
+<section
+id="reviews"
+class="bg-zinc-950 py-28 px-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <div class="text-center mb-20">
+
+      <h2 class="text-5xl font-black">
+        Client Reviews
+      </h2>
+
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-black border border-zinc-800 rounded-3xl p-8">
+
+        <div class="text-yellow-400 text-2xl">
+          ★★★★★
+        </div>
+
+        <p class="mt-5 text-gray-300">
+          Amazing website design and fast delivery.
+        </p>
+
+      </div>
+
+      <div class="bg-black border border-zinc-800 rounded-3xl p-8">
+
+        <div class="text-yellow-400 text-2xl">
+          ★★★★★
+        </div>
+
+        <p class="mt-5 text-gray-300">
+          Professional work with budget pricing.
+        </p>
+
+      </div>
+
+      <div class="bg-black border border-zinc-800 rounded-3xl p-8">
+
+        <div class="text-yellow-400 text-2xl">
+          ★★★★★
+        </div>
+
+        <p class="mt-5 text-gray-300">
+          Best website developer experience.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section
+id="contact"
+class="py-28 px-6 bg-gradient-to-r from-cyan-500 to-blue-700 text-center">
+
+  <h2 class="text-5xl md:text-6xl font-black text-black">
+
+    Ready To Build Your Website?
+
+  </h2>
+
+  <p class="mt-6 text-black text-xl font-semibold">
+
+    Contact SH Web Developer Today
+
+  </p>
+
+  <div class="mt-12 flex flex-col sm:flex-row gap-5 justify-center">
+
+    <a
+    href="tel:9650787601"
+    class="bg-black text-white px-10 py-5 rounded-2xl font-bold hover:scale-105 transition">
+
+      Call Now
+
+    </a>
+
+    <a
+    href="https://wa.me/919650787601"
+    class="bg-white text-black px-10 py-5 rounded-2xl font-bold hover:scale-105 transition">
+
+      WhatsApp Chat
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black border-t border-zinc-800 py-10 text-center text-gray-500">
+
+  <p>
+    © 2026 SH WEB DEVELOPER • Budget Friendly Web Solutions
+  </p>
+
+</footer>
+
+</body>
+</html>
